@@ -1,1 +1,6 @@
-{"version": "158.0.8127.107", "downloads": {"windows-x64": "https://github.com/SuR1k-dev/ssChromium/releases/download/v158.0.8127.107/sschromium-158.0.8127.107-windows-x64.zip"}}
+{
+  "version": "159.0.8154.108",
+  "downloads": {
+    "windows-x64": "https://github.com/SuR1k-dev/ssChromium/releases/download/v159.0.8154.108/sschromium-159.0.8154.108-windows-x64.zip"
+  }
+}
